@@ -18,22 +18,20 @@ h1 {
 	margin: 0px;
 }
 
-#stories_list, #stories_search {
-	vertical-align: top;
-        top: 15%;
-	height: 20%;  /* Use a javascript fix to set height */
-	width: 24%;
-	position: fixed;
-	overflow-y: auto;
-	/*paddin-bottom: 150px;*/
-	/*background-color: blue;*/
+#stories_search {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	background-color: white;
 	list-style-type: none;
-	padding: 0px;
+	padding: 0px 0px 10px 0px;
+	margin: 0px;
 }
 
 #stories_list {
-        top: 35%;
-        height: 55%;  /* Use a javascript fix to set height */
+	list-style-type: none;
+	padding: 0px;
+	margin: 0px;
 }
 
 #stories_list li:not(.control_item) {
